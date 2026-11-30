@@ -1,0 +1,2 @@
+# Required only to generate PNG figures on a local computer.
+matplotlib>=3.8
